@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор паролей</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Генератор паролей</h2>
+    
+    <div class="result-box">
+      <input type="text" id="passwordOutput" readonly placeholder="Нажмите «Сгенерировать»">
+      <button id="copyBtn" title="Скопировать">Копировать</button>
+    </div>
+
+    <div class="settings">
+      <div class="setting-item">
+        <label for="lengthSlider">Длина пароля: <span id="lengthValue">16</span></label>
+        <input type="range" id="lengthSlider" min="6" max="32" value="16">
+      </div>
+      
+      <label class="checkbox-item">
+        <input type="checkbox" id="uppercase" checked> Заглавные буквы (A–Z)
+      </label>
+      <label class="checkbox-item">
+        <input type="checkbox" id="lowercase" checked> Строчные буквы (a–z)
+      </label>
+      <label class="checkbox-item">
+        <input type="checkbox" id="numbers" checked> Цифры (0–9)
+      </label>
+      <label class="checkbox-item">
+        <input type="checkbox" id="symbols" checked> Спецсимволы (!@#$%^&*)
+      </label>
+    </div>
+
+    <button id="generateBtn" class="main-btn">Сгенерировать пароль</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
